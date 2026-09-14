@@ -3,7 +3,7 @@
 - 👨‍💻 Working as a **Senior Full Stack Software Developer**
 - 📖 Studying topics in **Data Engineering** and **Data Science**
 - 🎓 PhD at the Faculty of Electrical and Computer Engineering ([FEEC - UNICAMP](https://prpg.unicamp.br/en/))
-  - 🔬 Research focused on **Internet of Things and Software Architecture**
+- 🔬 Research focused on **Software Architecture for Internet of Things**
 - 🐧 Passionate about open source projects like **Linux**, **Gnome** and **VSCodium**
 
 #### Languages ​​I use in order of greatest frequency
