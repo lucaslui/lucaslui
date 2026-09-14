@@ -1,9 +1,9 @@
 #### Hi there, I'm Lucas and I am
 
 - 👨‍💻 Working as a **Senior Full Stack Software Developer**
-- 🧑‍🏫 In my free time, I teach as a **PhD Professor** ([courses](https://iotcursosunicamp.com.br/))
-- 🎓 And conduct research in the field of Internet of Things ([papers](https://scholar.google.es/citations?user=HiZOf4QAAAAJ&hl=es&oi=ao))
-- 📖 Studying out of curiosity topics in **Data Enginnering** and **Data Science**
+- 📖 Studying topics in **Data Engineering** and **Data Science**
+- 🎓 PhD at the Faculty of Electrical and Computer Engineering ([FEEC - UNICAMP](https://prpg.unicamp.br/en/))
+  - 🔬 Research focused on **Internet of Things and Software Architecture**
 - 🐧 Passionate about open source projects like **Linux**, **Gnome** and **VSCodium**
 
 #### Languages ​​I use in order of greatest frequency
