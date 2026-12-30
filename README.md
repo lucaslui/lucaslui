@@ -40,4 +40,4 @@
   <img alt="Azure" height="30" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg">
 </p>
 
-#### Please feel free to contact me via [![Gmail](https://img.shields.io/badge/-Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:lucasluimotta@gmail.com) or [![LinkedIn](https://img.shields.io/badge/-Linkedin-007ACC?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-lui-motta/)
+#### Check out my [Portfolio](https://lucaslui.github.io/) and feel free to connect with me on [LinkedIn](https://www.linkedin.com/in/lucas-lui-motta/)
