@@ -3,7 +3,7 @@
 - 👨‍💻 Working as a **Senior Software Engineer**
 - 🤖 Gradually expanding into **AI Engineering** (LLMs, agents, RAG, LangGraph)
 - 📚 Enjoying digging into **Data Engineering** and **Data Science** topics as a hobby
-- 🔬 A PhD researcher on **Software Architecture, IoT and Machine Learning** ([Profile](https://scholar.google.com/citations?user=HiZOf4QAAAAJ&hl=pt-BR))
+- 🎓 A former researcher, PhD in **Software Architecture, IoT and Machine Learning** ([Profile](https://scholar.google.com/citations?user=HiZOf4QAAAAJ&hl=pt-BR))
 - 🏆 Passionate about testing myself on platforms like [LeetCode](https://leetcode.com/lucaslui) and [Kaggle](https://www.kaggle.com/lucaslui)
 - 🐧 A user and follower of open source projects like **Linux**, **Gnome** and **VSCodium**
 
