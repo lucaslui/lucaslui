@@ -3,7 +3,7 @@
 - 👨‍💻 Working as a **Senior Software Engineer**
 - 🤖 Diving into **AI Engineering** (LLMs, agents, RAG, LangGraph)
 - 📚 Interested in **Data Engineering** and **Data Science** as hobbies
-- 🎓 PhD in **Electrical and Computer Engineering** ([Profile](https://scholar.google.com/citations?user=HiZOf4QAAAAJ&hl=pt-BR))
+- 🎓 PhD researcher in **Electrical and Computer Engineering** ([Papers](https://scholar.google.com/citations?user=HiZOf4QAAAAJ&hl=pt-BR))
 - 🏆 Passionate about challenging myself on platforms like [LeetCode](https://leetcode.com/lucaslui) and [Kaggle](https://www.kaggle.com/lucaslui)
 - 🐧 Enthusiast of open-source technologies like **Linux**, **GNOME**, and **VSCodium**
 
